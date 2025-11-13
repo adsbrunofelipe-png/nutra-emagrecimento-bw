@@ -1,0 +1,93 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║                  SITE INDEX - INSTRUÇÕES DE INSTALAÇÃO                     ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+ARQUIVOS INCLUSOS:
+─────────────────
+✓ index.html                    - Arquivo principal da página
+✓ assets/index-BdjorPyf.js     - JavaScript compilado
+✓ assets/index-gBb9DTMl.css    - CSS compilado
+✓ INSTRUCOES_INSTALACAO.md     - Instruções detalhadas
+
+ESTRUTURA ESPERADA NA HOSPEDAGEM:
+──────────────────────────────────
+/public_html/ (ou raiz do seu domínio)
+├── index.html
+├── assets/
+│   ├── index-BdjorPyf.js
+│   └── index-gBb9DTMl.css
+└── (outros arquivos da hospedagem)
+
+PASSOS PARA INSTALAR:
+─────────────────────
+
+1. EXTRAIR O ZIP
+   - Descompacte o arquivo site-index.zip em seu computador
+
+2. FAZER UPLOAD VIA FTP
+   - Abra seu cliente FTP (FileZilla, WinSCP, etc.)
+   - Conecte-se com as credenciais da hospedagem
+   - Navegue até a pasta raiz (public_html/ ou www/)
+   - Faça upload de TODOS os arquivos mantendo a estrutura
+
+3. FAZER UPLOAD VIA GERENCIADOR DE ARQUIVOS
+   - Acesse o painel de controle da hospedagem (cPanel, Plesk, etc.)
+   - Abra o Gerenciador de Arquivos
+   - Navegue até public_html/ ou a raiz do domínio
+   - Clique em Upload e selecione todos os arquivos
+   - Confirme o upload
+
+4. TESTAR O SITE
+   - Acesse seu domínio no navegador
+   - Verifique se a página de QUIZ carrega
+   - Clique nos botões para testar a navegação
+   - Teste em mobile para verificar responsividade
+
+CARACTERÍSTICAS DO SITE:
+───────────────────────
+✓ Página de QUIZ com pergunta e dois botões (Yes/No)
+✓ Página de VÍDEO com player Converteai integrado
+✓ Comentários com replies aninhadas (estilo Facebook)
+✓ Contador dinâmico de visualizações (391-981)
+✓ Barra de aviso laranja com data formatada
+✓ Footer com links legais
+✓ 100% responsivo para mobile, tablet e desktop
+✓ Google Pixel integrado (ID: 691541b73e85b80456f38dd2)
+✓ UTMify integrado para rastreamento de UTMs
+
+TÍTULOS DAS ABAS:
+─────────────────
+- Página Quiz: "QUIZ"
+- Página Vídeo: "WATCH NOW"
+
+ROTAS:
+──────
+- / (raiz) → Página de QUIZ
+- /video → Página de VÍDEO
+
+PROBLEMAS COMUNS:
+──────────────────
+
+❌ O site não carrega
+   → Verifique se index.html está na raiz
+   → Verifique se a pasta assets/ existe no mesmo nível
+   → Limpe o cache do navegador
+
+❌ O vídeo não aparece
+   → O player pode levar alguns segundos para carregar
+   → Verifique a conexão de internet
+   → Teste em outro navegador
+
+❌ Os estilos não aparecem
+   → Limpe o cache (Ctrl+Shift+Delete)
+   → Verifique se os arquivos em assets/ foram enviados
+   → Verifique se os caminhos dos arquivos estão corretos
+
+SUPORTE:
+─────────
+Para mais informações detalhadas, consulte o arquivo:
+INSTRUCOES_INSTALACAO.md
+
+═════════════════════════════════════════════════════════════════════════════
+Versão: 1.0 | Data: 12 de Novembro de 2025 | Status: Pronto para Produção
+═════════════════════════════════════════════════════════════════════════════
